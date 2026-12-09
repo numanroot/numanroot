@@ -1,4 +1,4 @@
-### Hi there, I'm Nomonjon Ormonov 👋
+### Hi there, I'm Numan Urmonov 👋
 
 I am an aspiring **Fachinformatiker für Systemintegration** (IT Specialist for System Integration) with a strong foundational background in **Linux administration, computer networking, cybersecurity, and software development**. 
 
